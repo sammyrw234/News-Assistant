@@ -45,4 +45,4 @@ def execute_tool(name: str, args: dict):
     try:
         return TOOL_FUNCTIONS[name](**args)
     except Exception as e:
-        return {"error": str(e)}   # the model sees the failure and can adapt
+        return {"error": str(e)}   

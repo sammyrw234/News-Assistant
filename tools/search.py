@@ -1,4 +1,4 @@
-from config import tavily
+from config import tavily, TIME_SEARCH
 
 
 def search_web(query: str, topic: str = "general",
@@ -6,7 +6,7 @@ def search_web(query: str, topic: str = "general",
     kwargs = {
         "query": query,
         "topic": topic,
-        "time_range": "week",   # always the past week
+        "time_range": TIME_SEARCH,   
         "max_results": 5,
     }
     if domains:

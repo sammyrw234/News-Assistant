@@ -12,7 +12,8 @@ RESEARCH_FORMAT = {
                     "type": "object",
                     "properties": {
                         "finding": {"type": "string", "description": "One-sentence takeaway"},
-                        "details": {"type": "string", "description": "2-3 sentences of supporting detail from the sources"},
+                        "details": {"type": "string",
+                                    "description": "2-3 sentences of supporting detail from the sources"},
                         "sources": {
                             "type": "array",
                             "items": {
