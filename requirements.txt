@@ -1,0 +1,8 @@
+python-dotenv
+openai
+tavily-python
+httpx
+trafilatura
+python-dotenv
+pysocks
+pytest
